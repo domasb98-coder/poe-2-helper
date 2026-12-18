@@ -1,0 +1,1185 @@
+{
+  "buildName": "Anime Princess - Spark Comet Stormweaver (1.0)",
+  "class": "Sorceress (Stormweaver)",
+  "guideUrl": "https://mobalytics.gg/poe-2/builds/animeprincess-stormweaver-sorc-league-starter",
+  "notes": "1.0 Staff prefiksai duoda iki 100% More Spell DMG (dėk Iron Rune arba Desert Rune dėl Ignite). BUGAS: nespausk Orb of Storms zonose Ogham Manor ir Traitor's Passage – crashina žaidimą!",
+  "vendorRegex": [
+    {
+      "label": "Anime Princess Strict (Batai + Ginklai)",
+      "regex": "\\d+% i.+mov|+.*ills$|taic|chim|oari|ttun|ipho"
+    },
+    {
+      "label": "Anime Princess Platus (Visi naudingi)",
+      "regex": "y: r|ch.+res|\\d+% i.+mov|ell.*ge$|\\d l.+da|^\\+.*l sp.*ls$|^\\+.*ng sp.*ls$|spiri|st spe|\\d.+life|s: (am|ri|st)"
+    },
+    {
+      "label": "Ginklai (+Skills / Cast / More DMG)",
+      "regex": "spell skills|lightning skills|fire skills|cast speed|more spell"
+    },
+    {
+      "label": "Spirit / ES / Mana / Resistai",
+      "regex": "spirit|energy shield|mana regeneration|resistance"
+    }
+  ],
+  "acts": [
+    {
+      "act": 1,
+      "name": "Act 1",
+      "gems": [
+        {
+          "name": "Ember Fusillade",
+          "type": "active",
+          "role": "Pagrindinis (nuo kai atsirakina)",
+          "supports": [
+            {
+              "name": "Compressed Duration I",
+              "color": "int"
+            },
+            {
+              "name": "Swift Affliction I",
+              "color": "dex"
+            }
+          ]
+        },
+        {
+          "name": "Orb of Storms",
+          "type": "active",
+          "role": "Kombas su Fusillade (⚠️ NE Ogham Manor!)",
+          "supports": [
+            {
+              "name": "Overabundance I",
+              "color": "int"
+            },
+            {
+              "name": "Unleash",
+              "color": "int"
+            }
+          ]
+        },
+        {
+          "name": "Spark",
+          "type": "active",
+          "role": "Pradžia (Unleash paskui perkelk ant OoS)",
+          "supports": [
+            {
+              "name": "Controlled Destruction",
+              "color": "int"
+            },
+            {
+              "name": "Rapid Casting I",
+              "color": "int"
+            }
+          ]
+        },
+        {
+          "name": "Frost Bomb",
+          "type": "active",
+          "role": "Exposure bosams",
+          "supports": [
+            {
+              "name": "Rapid Casting I",
+              "color": "int"
+            }
+          ]
+        },
+        {
+          "name": "Flame Wall / Contagion",
+          "type": "active",
+          "role": "Papildoma žala anksti",
+          "supports": [
+            {
+              "name": "Prolonged Duration I",
+              "color": "int"
+            },
+            {
+              "name": "Magnified Area I",
+              "color": "int"
+            }
+          ]
+        },
+        {
+          "name": "Mana Remnants",
+          "type": "spirit",
+          "role": "Pirmas Spirit buffas (manos palaikymui)",
+          "supports": [
+            {
+              "name": "Harmonic Remnants I",
+              "color": "int"
+            }
+          ]
+        }
+      ],
+      "skillTree": {
+        "treeImage": "tree_act1.png",
+        "ascendancy": "Dar nėra (1-as Trial bus Act 2)",
+        "priorities": [
+          "Pradžios Spell Damage mazgai (3 taškai iš starto)",
+          "Cast Speed ir Elemental / Spell Damage šakos",
+          "Mana Regeneration ir Efficient Casting, jei pradeda trūkti manos",
+          "Neimk Energy Shield per anksti – pirma žala ir cast speed"
+        ]
+      },
+      "checklist": [
+        {
+          "zone": "Clearfell",
+          "task": "Beira of the Rotten Pack (+10% Cold Res – panaudok Head of the Winter Wolf)"
+        },
+        {
+          "zone": "Freythorn",
+          "task": "The King in the Mists (+30 Spirit – panaudok kaukolę)"
+        },
+        {
+          "zone": "Hunting Grounds",
+          "task": "The Crowbell (+2 Weapon Set Passives)"
+        },
+        {
+          "zone": "Ogham Farmlands",
+          "task": "Una's Lute -> grąžink Unai (+2 Weapon Set Passives)"
+        },
+        {
+          "zone": "Ogham Manor",
+          "task": "Candlemass (+20 Max Life) | ⚠️ BE ORB OF STORMS"
+        },
+        {
+          "zone": "Ogham Manor",
+          "task": "Count Geonor (Act 1 Bosas)"
+        }
+      ],
+      "route": {
+        "note": "Pagrindinis kelias pažymėtas vientisu rėmeliu, šoninės atšakos – punktyriniu žalsvu rėmeliu.",
+        "steps": [
+          {
+            "zone": "Clearfell",
+            "type": "main",
+            "reward": "+10% Cold Res",
+            "tell": "Beira vidury/šiaurėj pagal dainavimą, išėjimas į Grelwood viršuj dešinėj. Mud Burrow praleisk."
+          },
+          {
+            "zone": "The Grelwood",
+            "type": "main",
+            "tell": "Upė veda į Red Vale, šviečiančios šaknys į Tree of Souls, oranžiniai grybai į Grim Tangle."
+          },
+          {
+            "zone": "Red Vale",
+            "type": "branch",
+            "reward": "3 Obeliskai",
+            "tell": "3 obeliskai ratu – surink runas Tree of Souls atrakinimui."
+          },
+          {
+            "zone": "Grim Tangle",
+            "type": "main",
+            "tell": "Bėk tiesiai į Cemetery of the Eternals."
+          },
+          {
+            "zone": "Cemetery of the Eternals",
+            "type": "main",
+            "tell": "Išvalyk Mausoleum + Tomb of the Consort ir atrakink vartus."
+          },
+          {
+            "zone": "Hunting Grounds",
+            "type": "main",
+            "reward": "+2 pasyvai",
+            "tell": "Bėk kraštais/kampais: ženklas į Farmlands, kruvini pėdsakai pas Crowbell (+2 pasyvai), ritualas parodo kelią į Freythorn."
+          },
+          {
+            "zone": "Freythorn",
+            "type": "branch",
+            "reward": "+30 Spirit",
+            "tell": "Šaka iš Hunting Grounds: užbaik ritualus ir nužudyk The King in the Mists (+30 Spirit)."
+          },
+          {
+            "zone": "Ogham Farmlands",
+            "type": "main",
+            "reward": "+2 pasyvai",
+            "tell": "Eik į priešingą pusę nuo įėjimo → Una's Lute (grąžink Unai) → Ogham Village."
+          },
+          {
+            "zone": "Ogham Village",
+            "type": "main",
+            "tell": "Pereik kaimą link The Executioner ir įėjimo į Ogham Manor."
+          },
+          {
+            "zone": "Ogham Manor",
+            "type": "boss",
+            "reward": "+20 Life",
+            "tell": "1 aukštas: į ŠR per tiltą pas Candlemass (+20 Life), tada į PR į 2 aukštą pas Count Geonor. ⚠️ NENAUDOK Orb of Storms!"
+          }
+        ]
+      }
+    },
+    {
+      "act": 2,
+      "name": "Act 2",
+      "gems": [
+        {
+          "name": "Ember Fusillade",
+          "type": "active",
+          "role": "Pagrindinis (krauk prie Orbų ir paleisk)",
+          "supports": [
+            {
+              "name": "Compressed Duration I",
+              "color": "int"
+            },
+            {
+              "name": "Swift Affliction I",
+              "color": "dex"
+            },
+            {
+              "name": "Considered Casting",
+              "color": "int"
+            }
+          ]
+        },
+        {
+          "name": "Orb of Storms",
+          "type": "active",
+          "role": "Pagrindinis clear (⚠️ NE Traitor's Passage!)",
+          "supports": [
+            {
+              "name": "Overabundance I",
+              "color": "int"
+            },
+            {
+              "name": "Unleash",
+              "color": "int"
+            }
+          ]
+        },
+        {
+          "name": "Frost Bomb",
+          "type": "active",
+          "role": "Bosams (Exposure)",
+          "supports": [
+            {
+              "name": "Potent Exposure",
+              "color": "int"
+            },
+            {
+              "name": "Rapid Casting I",
+              "color": "int"
+            }
+          ]
+        },
+        {
+          "name": "Elemental Weakness",
+          "type": "active",
+          "role": "Curse bosams prieš burstą",
+          "supports": [
+            {
+              "name": "Focused Curse",
+              "color": "int"
+            }
+          ]
+        },
+        {
+          "name": "Mana Remnants",
+          "type": "spirit",
+          "role": "Spirit buffas",
+          "supports": [
+            {
+              "name": "Harmonic Remnants I",
+              "color": "int"
+            },
+            {
+              "name": "Clarity I",
+              "color": "int"
+            }
+          ]
+        }
+      ],
+      "skillTree": {
+        "treeImage": "tree_act2.png",
+        "ascendancy": "1-as Ascendancy (Sekhemas): Remnant šaka (dvigubi Remnants / pickup range) arba Shaper of Storms",
+        "priorities": [
+          "Exposure Effect mazgai (1.0 patche gavo +30% buffą)",
+          "Skill Limit / Duration mazgai (kad Orb of Storms ilgiau ir daugiau šaudytų)",
+          "Spell Damage + Cast Speed + Mana Regen",
+          "Jei dūsti dėl statsų – imk Attribute mazgus pagal gemų reikalavimus"
+        ]
+      },
+      "checklist": [
+        {
+          "zone": "Traitor's Passage",
+          "task": "Balbala, the Traitor (atrakina Sekhemas) | ⚠️ BE ORB OF STORMS"
+        },
+        {
+          "zone": "Trial of the Sekhemas",
+          "task": "1-as Ascendancy (+2 taškai – Stormweaver)"
+        },
+        {
+          "zone": "Keth",
+          "task": "Kabala, Constrictor Queen (+2 Weapon Set Passives)"
+        },
+        {
+          "zone": "Valley of the Titans",
+          "task": "Relic Altar (+1 Charm Slot + Charm bonusas)"
+        },
+        {
+          "zone": "Deshar",
+          "task": "Final Letter -> Shambrin (+2 Weapon Set Passives)"
+        },
+        {
+          "zone": "The Spires of Deshar",
+          "task": "Sisters of Garukhan (+10% Lightning Resistance)"
+        },
+        {
+          "zone": "The Dreadnought",
+          "task": "Jamanra, the Abomination (Act 2 Bosas)"
+        }
+      ],
+      "route": {
+        "note": "Po Halani Gates 3 šakos (Keth, Mastodon, Valley of the Titans) atveria kelią į Deshar.",
+        "steps": [
+          {
+            "zone": "Vastiri Outskirts",
+            "type": "main",
+            "tell": "Pereik zoną link Ardura Caravan."
+          },
+          {
+            "zone": "Mawdun Quarry / Mine",
+            "type": "main",
+            "tell": "Per Quarry tiesiai į Mawdun Mine."
+          },
+          {
+            "zone": "Traitor's Passage",
+            "type": "branch",
+            "reward": "1-as Ascendancy",
+            "tell": "Nužudyk Balbala → atrakina Trial of the Sekhemas. ⚠️ NENAUDOK Orb of Storms!"
+          },
+          {
+            "zone": "Halani Gates",
+            "type": "main",
+            "tell": "Paspausk 3 svirtis vartams atidaryti."
+          },
+          {
+            "zone": "Keth",
+            "type": "main",
+            "reward": "+2 pasyvai",
+            "tell": "Eik ta kryptimi, kur žiūri įėjimas; Kabala randama duobėj vidury (+2 pasyvai)."
+          },
+          {
+            "zone": "Lost City / Buried Shrines",
+            "type": "main",
+            "tell": "Per Lost City į Buried Shrines."
+          },
+          {
+            "zone": "Mastodon Badlands / Bone Pits",
+            "type": "main",
+            "tell": "Per Mastodon Badlands į Bone Pits."
+          },
+          {
+            "zone": "Valley of the Titans",
+            "type": "branch",
+            "reward": "+1 Charm Slot",
+            "tell": "Surink 3 seals → Relic Altar (+1 Charm Slot + Charm bonusas)."
+          },
+          {
+            "zone": "Deshar",
+            "type": "main",
+            "reward": "+2 pasyvai",
+            "tell": "Surask Final Letter → grąžink Shambrin (+2 pasyvai)."
+          },
+          {
+            "zone": "The Spires of Deshar",
+            "type": "main",
+            "reward": "+10% Light Res",
+            "tell": "Sisters of Garukhan (+10% Lightning Resistance)."
+          },
+          {
+            "zone": "The Dreadnought",
+            "type": "boss",
+            "tell": "Act 2 bosas: Jamanra, the Abomination."
+          }
+        ]
+      }
+    },
+    {
+      "act": 3,
+      "name": "Act 3",
+      "gems": [
+        {
+          "name": "Ember Fusillade",
+          "type": "active",
+          "role": "Prioritetas papildomiems Support socketams",
+          "supports": [
+            {
+              "name": "Compressed Duration I",
+              "color": "int"
+            },
+            {
+              "name": "Swift Affliction I",
+              "color": "dex"
+            },
+            {
+              "name": "Considered Casting",
+              "color": "int"
+            }
+          ]
+        },
+        {
+          "name": "Orb of Storms",
+          "type": "active",
+          "role": "Mėtyk 3 orbus per Unleash",
+          "supports": [
+            {
+              "name": "Overabundance I",
+              "color": "int"
+            },
+            {
+              "name": "Unleash",
+              "color": "int"
+            },
+            {
+              "name": "Rising Tempest",
+              "color": "int"
+            }
+          ]
+        },
+        {
+          "name": "Mana Tempest",
+          "type": "active",
+          "role": "Bosams ir sunkiems Rare mobams",
+          "supports": [
+            {
+              "name": "Efficiency I",
+              "color": "int"
+            }
+          ]
+        },
+        {
+          "name": "Sigil of Power",
+          "type": "active",
+          "role": "Ant antro ginklo (Chiming Staff weapon swap)",
+          "supports": [
+            {
+              "name": "Prolonged Duration I",
+              "color": "int"
+            },
+            {
+              "name": "Magnified Area I",
+              "color": "int"
+            }
+          ]
+        },
+        {
+          "name": "Mana Remnants + Siphon Elements",
+          "type": "spirit",
+          "role": "Persistent Spirit buffai (ieškok Spirit ant šarvų)",
+          "supports": [
+            {
+              "name": "Harmonic Remnants I",
+              "color": "int"
+            }
+          ]
+        }
+      ],
+      "skillTree": {
+        "treeImage": "tree_act3.png",
+        "ascendancy": "2-as Ascendancy (Trial of Chaos): Shaper of Storms / Double Shock (Strike Twice)",
+        "priorities": [
+          "Tęsiam Elemental / Lightning + Fire Damage mazgus",
+          "Pradedam traukti link viršutinės Energy Shield zonos",
+          "Mana Regeneration / Reduced Mana Cost (kad išlaikytum Mana Tempest)",
+          "Pasilik taškų, jei reikės šokt prie Exposure / Curse stiprinimo"
+        ]
+      },
+      "checklist": [
+        {
+          "zone": "Jungle Ruins",
+          "task": "Mighty Silverfist (+2 Weapon Set Passives)"
+        },
+        {
+          "zone": "The Azak Bog",
+          "task": "Ignagduk, the Bog Witch (+30 Spirit – panaudok kaukolę)"
+        },
+        {
+          "zone": "The Venom Crypts",
+          "task": "Venom Draught -> Servi (imk +25% Mana Regeneration Rate)"
+        },
+        {
+          "zone": "Jiquani's Machinarium",
+          "task": "Blackjaw, the Remnant (+10% Fire Resistance)"
+        },
+        {
+          "zone": "Temple of Chaos",
+          "task": "Trial of Chaos – 2-as Ascendancy (+2 taškai)"
+        },
+        {
+          "zone": "Aggorat",
+          "task": "Sacrificial Heart -> Blood Sacrifice altar (+2 Weapon Set Passives)"
+        },
+        {
+          "zone": "Black Chambers",
+          "task": "Doryani (Act 3 Bosas)"
+        }
+      ],
+      "route": {
+        "note": "Nepamiršk 2 svarbių šakų: Venom Crypts (+25% Mana Regen) prie Jungle Ruins WP ir Azak Bog (+30 Spirit).",
+        "steps": [
+          {
+            "zone": "Sandswept Marsh",
+            "type": "main",
+            "tell": "Pradinė zona link Ziggurat Encampment."
+          },
+          {
+            "zone": "Jungle Ruins",
+            "type": "main",
+            "reward": "+2 pasyvai",
+            "tell": "Silverfist griuvėsių žiede (+2 pasyvai); Venom Crypts durys prie pat Waypointo."
+          },
+          {
+            "zone": "The Venom Crypts",
+            "type": "branch",
+            "reward": "+25% Mana Regen",
+            "tell": "Šaka prie pat Jungle Ruins WP: Venom Draught → Servi (+25% Mana Regeneration Rate)."
+          },
+          {
+            "zone": "Infested Barrens",
+            "type": "main",
+            "tell": "Išėjimas krašte priešingoje pusėje nuo įėjimo."
+          },
+          {
+            "zone": "The Azak Bog",
+            "type": "branch",
+            "reward": "+30 Spirit",
+            "tell": "Šaka iš Infested Barrens: Ignagduk, the Bog Witch (+30 Spirit – panaudok kaukolę)."
+          },
+          {
+            "zone": "Chimeral Wetlands",
+            "type": "main",
+            "reward": "2-as Ascendancy",
+            "tell": "Atrakina Temple of Chaos / Trial of Chaos (2-as Ascendancy)."
+          },
+          {
+            "zone": "Jiquani's Machinarium / Sanctum",
+            "type": "main",
+            "reward": "+10% Fire Res",
+            "tell": "Blackjaw (+10% Fire Resistance) ir Soul Cores."
+          },
+          {
+            "zone": "Matlan Waterways",
+            "type": "main",
+            "tell": "Nuleisk vandenį svirtimis link Drowned City."
+          },
+          {
+            "zone": "Drowned City / Apex of Filth",
+            "type": "main",
+            "tell": "Per Drowned City į Apex of Filth."
+          },
+          {
+            "zone": "Temple of Kopec",
+            "type": "main",
+            "tell": "Kilk aukštyn per šventyklos aukštus."
+          },
+          {
+            "zone": "Utzaal",
+            "type": "main",
+            "tell": "Pereik Utzaal link Aggorat."
+          },
+          {
+            "zone": "Aggorat",
+            "type": "main",
+            "reward": "+2 pasyvai",
+            "tell": "Sacrificial Heart → Blood Sacrifice altar (+2 Weapon Set Passives)."
+          },
+          {
+            "zone": "Black Chambers",
+            "type": "boss",
+            "tell": "Act 3 bosas: Doryani."
+          }
+        ]
+      }
+    },
+    {
+      "act": 4,
+      "name": "Act 4",
+      "gems": [
+        {
+          "name": "Ember Fusillade",
+          "type": "active",
+          "role": "Pagrindinis bosų lydytojas",
+          "supports": [
+            {
+              "name": "Compressed Duration I",
+              "color": "int"
+            },
+            {
+              "name": "Swift Affliction I",
+              "color": "dex"
+            },
+            {
+              "name": "Considered Casting",
+              "color": "int"
+            }
+          ]
+        },
+        {
+          "name": "Orb of Storms",
+          "type": "active",
+          "role": "Papildomi socketai čia duoda didžiausią DMG šuolį",
+          "supports": [
+            {
+              "name": "Overabundance I",
+              "color": "int"
+            },
+            {
+              "name": "Unleash",
+              "color": "int"
+            },
+            {
+              "name": "Rising Tempest",
+              "color": "int"
+            }
+          ]
+        },
+        {
+          "name": "Frost Bomb + Elemental Weakness",
+          "type": "active",
+          "role": "Bosų debuffų kombas",
+          "supports": [
+            {
+              "name": "Potent Exposure",
+              "color": "int"
+            },
+            {
+              "name": "Focused Curse",
+              "color": "int"
+            },
+            {
+              "name": "Spell Cascade",
+              "color": "int"
+            }
+          ]
+        },
+        {
+          "name": "Mana Remnants + Siphon Elements",
+          "type": "spirit",
+          "role": "Spirit buffai (Glowswarm žiedas padeda manai)",
+          "supports": [
+            {
+              "name": "Harmonic Remnants I",
+              "color": "int"
+            }
+          ]
+        }
+      ],
+      "skillTree": {
+        "treeImage": "tree_act4.png",
+        "ascendancy": "Turėtum turėti 4 Ascendancy taškus",
+        "priorities": [
+          "Rimčiau investuojam į Energy Shield mazgus",
+          "Ailment Chance / Shock Magnitude (ruošiamės CoEA Comet)",
+          "Halls of the Dead tatuiruotėse imk Resistus arba Intelligence",
+          "Neskubėk į Chaos Inoculation – dar per mažai ES ant šmotų"
+        ]
+      },
+      "checklist": [
+        {
+          "zone": "Whakapanu Island",
+          "task": "Great White One -> Shark Fin pas Kaimana"
+        },
+        {
+          "zone": "Abandoned Prison",
+          "task": "Goddess of Justice (+30% Mana arba Life recovery iš flaskų)"
+        },
+        {
+          "zone": "Eye of Hinekora",
+          "task": "Silent Hall / Navali's Gift (+5% Maximum Mana)"
+        },
+        {
+          "zone": "Halls of the Dead",
+          "task": "3 Tattoos (Tawhoa / Tasalio / Ngamahu – Resistai arba Int)"
+        },
+        {
+          "zone": "Trial of the Ancestors",
+          "task": "Yama the White -> pas Navali (+2 Weapon Set Passives)"
+        },
+        {
+          "zone": "Journey's End",
+          "task": "Omniphobia, Fear Manifest -> pas Tujen (+2 Weapon Set Passives)"
+        },
+        {
+          "zone": "Heart of the Tribe",
+          "task": "Tavakai, the Chieftain (Act 4 Bosas)"
+        }
+      ],
+      "route": {
+        "note": "Hub – salos bet kokia tvarka, Arastas ir Ngakanu palik pabaigai.",
+        "steps": [
+          {
+            "zone": "Whakapanu Island",
+            "type": "branch",
+            "reward": "Shark Fin",
+            "tell": "Great White One → Shark Fin pas Kaimana (gynybos pamoka)."
+          },
+          {
+            "zone": "Abandoned Prison",
+            "type": "branch",
+            "reward": "+30% Flask Rec.",
+            "tell": "Goddess of Justice (+30% Mana arba Life recovery iš flaskų)."
+          },
+          {
+            "zone": "Eye of Hinekora",
+            "type": "branch",
+            "reward": "+5% Max Mana",
+            "tell": "Silent Hall / Navali's Gift (+5% Maximum Mana)."
+          },
+          {
+            "zone": "Halls of the Dead",
+            "type": "branch",
+            "reward": "3 Tattoos",
+            "tell": "3 Tattoos (Tawhoa / Tasalio / Ngamahu – imk Resistus arba Int)."
+          },
+          {
+            "zone": "Trial of the Ancestors",
+            "type": "branch",
+            "reward": "+2 pasyvai",
+            "tell": "Yama the White → pas Navali (+2 Weapon Set Passives)."
+          },
+          {
+            "zone": "Journey's End",
+            "type": "branch",
+            "reward": "+2 pasyvai",
+            "tell": "Omniphobia, Fear Manifest → pas Tujen (+2 Weapon Set Passives)."
+          },
+          {
+            "zone": "Arastas",
+            "type": "main",
+            "tell": "Palik pabaigai po visų salų apėjimo."
+          },
+          {
+            "zone": "Ngakanu",
+            "type": "main",
+            "tell": "Pereik Ngakanu link Heart of the Tribe."
+          },
+          {
+            "zone": "Heart of the Tribe",
+            "type": "boss",
+            "tell": "Act 4 bosas: Tavakai, the Chieftain."
+          }
+        ]
+      }
+    },
+    {
+      "act": 5,
+      "name": "Act 5",
+      "gems": [
+        {
+          "name": "Ember Fusillade (arba pradedam ruošti Spark)",
+          "type": "active",
+          "role": "Pagrindinis (Spark keisk kai ginklas jau stiprus)",
+          "supports": [
+            {
+              "name": "Compressed Duration I",
+              "color": "int"
+            },
+            {
+              "name": "Swift Affliction I",
+              "color": "dex"
+            },
+            {
+              "name": "Considered Casting",
+              "color": "int"
+            }
+          ]
+        },
+        {
+          "name": "Orb of Storms",
+          "type": "active",
+          "role": "⚠️ Niekada nedėk Controlled Destruction ant OoS!",
+          "supports": [
+            {
+              "name": "Overabundance I",
+              "color": "int"
+            },
+            {
+              "name": "Unleash",
+              "color": "int"
+            },
+            {
+              "name": "Rising Tempest",
+              "color": "int"
+            }
+          ]
+        },
+        {
+          "name": "Convalescence",
+          "type": "spirit",
+          "role": "Gynyba (greitas ES atstatymas)",
+          "supports": [
+            {
+              "name": "Efficiency I",
+              "color": "int"
+            }
+          ]
+        },
+        {
+          "name": "Mana Remnants + Siphon Elements",
+          "type": "spirit",
+          "role": "Po Blighted Crypt turėsi 100 bazinio Spirit",
+          "supports": [
+            {
+              "name": "Harmonic Remnants I",
+              "color": "int"
+            }
+          ]
+        }
+      ],
+      "skillTree": {
+        "treeImage": "tree_act5.png",
+        "ascendancy": "Patikrink, kad turėtum Shaper of Storms prieš Act 6 / Maps",
+        "priorities": [
+          "Didinam Maximum Energy Shield + ES Recharge Rate",
+          "Cast Speed + Lightning / Elemental Damage ruošiantis Spark swapui",
+          "Pasitikrink ar užtenka INT ir Spirit ant Body Armour + Amuleto"
+        ]
+      },
+      "checklist": [
+        {
+          "zone": "The Cisterns",
+          "task": "Roach Nests -> pas Elwynian (+5% Maximum Life)"
+        },
+        {
+          "zone": "The Grand Arena",
+          "task": "Thrax, Cyclops of Trarthus -> Veronica pas Cedrus (+2 Weapon Set Passives)"
+        },
+        {
+          "zone": "Blighted Crypt",
+          "task": "Heart of the Blight -> Gemcrust Skull (+40 Spirit – PRIVALOMA)"
+        },
+        {
+          "zone": "Den of Pleasure",
+          "task": "Armando, the Showman (+2 Weapon Set Passives)"
+        },
+        {
+          "zone": "Square of the Saviour",
+          "task": "Lumerius (Act 5 Bosas)"
+        }
+      ],
+      "route": {
+        "note": "Oriath – laikykis vienos sienos, kad greičiausiai rastum išėjimus.",
+        "steps": [
+          {
+            "zone": "Oriath Harbour",
+            "type": "main",
+            "tell": "Laikykis vienos sienos link Slums."
+          },
+          {
+            "zone": "Slums",
+            "type": "main",
+            "tell": "Laikykis vienos sienos link The Cisterns ir Estates."
+          },
+          {
+            "zone": "The Cisterns",
+            "type": "branch",
+            "reward": "+5% Max Life",
+            "tell": "Roach Nests → pas Elwynian (+5% Maximum Life)."
+          },
+          {
+            "zone": "Estates / Temple District",
+            "type": "main",
+            "tell": "Laikykis vienos sienos link The Grand Arena."
+          },
+          {
+            "zone": "The Grand Arena",
+            "type": "main",
+            "reward": "+2 pasyvai",
+            "tell": "Thrax, Cyclops of Trarthus → Veronica pas Cedrus (+2 Weapon Set Passives)."
+          },
+          {
+            "zone": "Blighted Crypt",
+            "type": "branch",
+            "reward": "+40 Spirit",
+            "tell": "Heart of the Blight → Gemcrust Skull (+40 Spirit – PRIVALOMA!)."
+          },
+          {
+            "zone": "Den of Pleasure",
+            "type": "main",
+            "reward": "+2 pasyvai",
+            "tell": "Armando, the Showman (+2 Weapon Set Passives)."
+          },
+          {
+            "zone": "Square of the Saviour",
+            "type": "boss",
+            "tell": "Act 5 bosas: Lumerius."
+          }
+        ]
+      }
+    },
+    {
+      "act": 6,
+      "name": "Act 6 / Endgame",
+      "gems": [
+        {
+          "name": "Spark",
+          "type": "active",
+          "role": "Endgame Main Clear (su Call of the Brotherhood)",
+          "supports": [
+            {
+              "name": "Controlled Destruction",
+              "color": "int"
+            },
+            {
+              "name": "Rapid Casting",
+              "color": "int"
+            },
+            {
+              "name": "Considered Casting",
+              "color": "int"
+            },
+            {
+              "name": "Efficiency",
+              "color": "int"
+            }
+          ]
+        },
+        {
+          "name": "Cast on Elemental Ailment",
+          "type": "spirit",
+          "role": "Triggerina Comet (Shock + Freeze + Ignite)",
+          "supports": [
+            {
+              "name": "Comet",
+              "color": "int"
+            },
+            {
+              "name": "Efficiency",
+              "color": "int"
+            },
+            {
+              "name": "Spell Cascade / Concentrated",
+              "color": "int"
+            }
+          ]
+        },
+        {
+          "name": "Orb of Storms",
+          "type": "active",
+          "role": "Padeda Sparkui ir krauna CoEA (BE Controlled Destruction!)",
+          "supports": [
+            {
+              "name": "Overabundance I",
+              "color": "int"
+            },
+            {
+              "name": "Unleash",
+              "color": "int"
+            }
+          ]
+        },
+        {
+          "name": "Frost Bomb + Elemental Weakness + Mana Tempest + Sigil of Power",
+          "type": "active",
+          "role": "Bosų burst rotacija",
+          "supports": [
+            {
+              "name": "Potent Exposure",
+              "color": "int"
+            },
+            {
+              "name": "Focused Curse",
+              "color": "int"
+            }
+          ]
+        },
+        {
+          "name": "Mana Remnants + Siphon Elements + Convalescence",
+          "type": "spirit",
+          "role": "Endgame Spirit paketas",
+          "supports": [
+            {
+              "name": "Harmonic Remnants I",
+              "color": "int"
+            }
+          ]
+        }
+      ],
+      "skillTree": {
+        "treeImage": "tree_endgame.png",
+        "treeImages": [
+          {
+            "label": "Act 6",
+            "file": "tree_act6.png"
+          },
+          {
+            "label": "Endgame - CoA Comet",
+            "file": "tree_endgame.png"
+          }
+        ],
+        "ascendancy": "Shaper of Storms (BŪTINA su Call of the Brotherhood!) + Strike Twice (Double Shock) + Remnants",
+        "priorities": [
+          "Chaos Inoculation (CI) – imk TIK kai turi solidų ES ant visų šmotų",
+          "Desert Rune ant ginklo (Extra Fire DMG -> Ignite papildomai krauna CoEA)",
+          "Amuleto Anoint: Conservative Casting (jei trūksta manos)",
+          "Aukštas ES, Cast Speed, +Level to Spell Skills, Cold/Lightning/Elemental DMG"
+        ]
+      },
+      "checklist": [
+        {
+          "zone": "Asala's Dream",
+          "task": "Asala, the Divine Sekhema (45% Cold Res, silpna prieš Lightning)"
+        },
+        {
+          "zone": "Doryani's Dream",
+          "task": "Doryani, the Prodigium"
+        },
+        {
+          "zone": "Tavakai's Dream",
+          "task": "Tavakai, the Ngakuramakoi"
+        },
+        {
+          "zone": "Oriana's Dream",
+          "task": "Oriana, the Fractured (+2 Weapon Set Passives)"
+        },
+        {
+          "zone": "Nexus of Nightmare",
+          "task": "The Beast (Finalinis kampanijos bosas)"
+        },
+        {
+          "zone": "The Ziggurat Refuge",
+          "task": "Pakalbėk su Doryani (+2 Weapon Set Passives – viso 24/24)"
+        }
+      ],
+      "route": {
+        "note": "Sapnai – pirmuosius 3 sapnus (Asala, Doryani, Tavakai) gali eiti bet kokia tvarka.",
+        "steps": [
+          {
+            "zone": "Corrupted Expanse",
+            "type": "main",
+            "tell": "Pradinė Act 6 zona link Sapnų."
+          },
+          {
+            "zone": "Asala's / Doryani's / Tavakai's Dream",
+            "type": "branch",
+            "reward": "3 Sapnai",
+            "tell": "3 sapnai bet kokia tvarka: Asala's Dream (45% Cold Res, silpna prieš Lightning), Doryani's Dream, Tavakai's Dream."
+          },
+          {
+            "zone": "Oriana's Dream",
+            "type": "main",
+            "reward": "+2 pasyvai",
+            "tell": "Oriana, the Fractured (+2 Weapon Set Passives)."
+          },
+          {
+            "zone": "Nexus of Nightmare",
+            "type": "boss",
+            "tell": "The Beast (Finalinis kampanijos bosas)."
+          },
+          {
+            "zone": "The Ziggurat Refuge",
+            "type": "branch",
+            "reward": "+2 pasyvai",
+            "tell": "Pakalbėk su Doryani (+2 Weapon Set Passives – viso 24/24)."
+          }
+        ]
+      }
+    }
+  ],
+  "bossRotation": {
+    "set2": "Sigil of Power → Frost Bomb → Elemental Weakness",
+    "set1": "Mana Tempest → Orb of Storms → Ember Fusillade / Spark"
+  },
+  "gear": {
+    "weaponPriorities": [
+      {
+        "stage": "Campaign",
+        "stats": "+Spell Skills, More Spell DMG, Cast Speed, Mana Regen"
+      },
+      {
+        "stage": "Spark",
+        "stats": "+Spell/Lightning Skills, Cast Speed, More Spell DMG"
+      },
+      {
+        "stage": "CoEA Comet",
+        "stats": "+All Spell Skills, Cold DMG, Extra Fire DMG, Cast Speed"
+      }
+    ],
+    "runes": "Iron Rune (kampanijoj, More/Inc Spell DMG), Desert Rune (prie CoEA Comet dėl Ignite)",
+    "charms": "Thawing, Stone, Grounding",
+    "chimingStaff": "Tik dėl Sigil of Power + Frost Bomb + Elemental Weakness (ant 2-o seto pasyvų – Exposure ir Curse magnitude).",
+    "notableUniques": [
+      "Glowswarm",
+      "Goldrim",
+      "Luminous Pace",
+      "Threaded Light",
+      "Call of the Brotherhood",
+      "Ventor's Gamble",
+      "Yoke of Suffering"
+    ],
+    "transitionChecklist": [
+      "Turiu Call of the Brotherhood žiedą",
+      "Turiu Extra Fire DMG arba Desert Rune ant ginklo (dėl Ignite)",
+      "Užtenka Spirit ant Body Armour + Amuleto visiems buffams",
+      "Paimtas Shaper of Storms (Ascendancy)",
+      "Turiu solidų Energy Shield ant Body Armour ir Helmet (tik tada spausti Chaos Inoculation)"
+    ],
+    "tradeLinks": [
+      {
+        "label": "Call of the Brotherhood",
+        "url": "https://www.pathofexile.com/trade2/search/poe2/?q=%7B%22query%22%3A%20%7B%22name%22%3A%20%22Call%20of%20the%20Brotherhood%22%7D%7D"
+      },
+      {
+        "label": "Glowswarm",
+        "url": "https://www.pathofexile.com/trade2/search/poe2/?q=%7B%22query%22%3A%20%7B%22name%22%3A%20%22Glowswarm%22%7D%7D"
+      },
+      {
+        "label": "Goldrim",
+        "url": "https://www.pathofexile.com/trade2/search/poe2/?q=%7B%22query%22%3A%20%7B%22name%22%3A%20%22Goldrim%22%7D%7D"
+      },
+      {
+        "label": "Threaded Light",
+        "url": "https://www.pathofexile.com/trade2/search/poe2/?q=%7B%22query%22%3A%20%7B%22name%22%3A%20%22Threaded%20Light%22%7D%7D"
+      },
+      {
+        "label": "Chiming Staff",
+        "url": "https://www.pathofexile.com/trade2/search/poe2/?q=%7B%22query%22%3A%20%7B%22type%22%3A%20%22Chiming%20Staff%22%7D%7D"
+      },
+      {
+        "label": "PoE 2 Trade (Pagrindinis)",
+        "url": "https://www.pathofexile.com/trade2/search/poe2/"
+      },
+      {
+        "label": "poe2.re (Regex)",
+        "url": "https://poe2.re"
+      }
+    ]
+  },
+  "levelReminders": [
+    {
+      "level": 10,
+      "message": "Atnaujink Life ir Mana Flasks (10 lyg. bazė)!"
+    },
+    {
+      "level": 16,
+      "message": "Atnaujink Flasks (16 lyg.) ir pasitikrink batus su Movement Speed."
+    },
+    {
+      "level": 23,
+      "message": "Atnaujink Life ir Mana Flasks (23 lyg. bazė)!"
+    },
+    {
+      "level": 25,
+      "message": "25 lyg. lūžis: nusipirk Chiming Staff (Set 2) ir lošk (gamble) dėl +3 Staff!"
+    },
+    {
+      "level": 30,
+      "message": "Atnaujink Life ir Mana Flasks (30 lyg. bazė)!"
+    },
+    {
+      "level": 40,
+      "message": "Atnaujink Flasks (40 lyg.) — Life: Instant Recovery, Mana: Charges/sec."
+    },
+    {
+      "level": 50,
+      "message": "Atnaujink Flasks (50 lyg.) ir siek 75% Elemental Resistances."
+    },
+    {
+      "level": 52,
+      "message": "52+ lyg. lūžis: pradėk rinkti Spirit ant Body Armour + Amuleto dėl CoEA!"
+    },
+    {
+      "level": 60,
+      "message": "Atnaujink Flasks (60 lyg.) ir ruošk aukšto ES šalmą/krūtinę prieš CI."
+    }
+  ]
+}
