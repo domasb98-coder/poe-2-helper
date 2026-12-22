@@ -1,8 +1,8 @@
 {
-  "buildName": "Anime Princess - Spark Comet Stormweaver (1.0)",
+  "buildName": "Anime Princess - Spark Comet Stormweaver (1.0.0c)",
   "class": "Sorceress (Stormweaver)",
   "guideUrl": "https://mobalytics.gg/poe-2/builds/animeprincess-stormweaver-sorc-league-starter",
-  "notes": "1.0 Staff prefiksai duoda iki 100% More Spell DMG (dėk Iron Rune arba Desert Rune dėl Ignite). BUGAS: nespausk Orb of Storms zonose Ogham Manor ir Traitor's Passage – crashina žaidimą!",
+  "notes": "1.0.0c: Staff prefiksai duoda iki 100% More Spell DMG (dėk Iron Rune arba Desert Rune dėl Ignite). Stormweaver 1.0.0c pataisa: Infusion Remnantai nebelieka amžinai ir neberesetina buffo taimerio pasiekus max Infusions. Senas Ogham Manor / Traitor's Passage Orb of Storms crashas dauguma atvejų pataisytas 1.0.0b/1.0.0c.",
   "vendorRegex": [
     {
       "label": "Anime Princess Strict (Batai + Ginklai)",
@@ -44,7 +44,7 @@
         {
           "name": "Orb of Storms",
           "type": "active",
-          "role": "Kombas su Fusillade (⚠️ NE Ogham Manor!)",
+          "role": "Kombas su Fusillade (Ogham Manor crashas dauguma pataisytas 1.0.0b/1.0.0c)",
           "supports": [
             {
               "name": "Overabundance I",
@@ -138,7 +138,7 @@
         },
         {
           "zone": "Ogham Manor",
-          "task": "Candlemass (+20 Max Life) | ⚠️ BE ORB OF STORMS"
+          "task": "Candlemass (+20 Max Life) | (senas OoS crashas dauguma pataisytas 1.0.0b/1.0.0c)"
         },
         {
           "zone": "Ogham Manor",
@@ -202,7 +202,7 @@
             "zone": "Ogham Manor",
             "type": "boss",
             "reward": "+20 Life",
-            "tell": "1 aukštas: į ŠR per tiltą pas Candlemass (+20 Life), tada į PR į 2 aukštą pas Count Geonor. ⚠️ NENAUDOK Orb of Storms!"
+            "tell": "1 aukštas: į ŠR per tiltą pas Candlemass (+20 Life), tada į PR į 2 aukštą pas Count Geonor. (Senas OoS crashas dauguma pataisytas 1.0.0b/1.0.0c)."
           }
         ]
       }
@@ -233,7 +233,7 @@
         {
           "name": "Orb of Storms",
           "type": "active",
-          "role": "Pagrindinis clear (⚠️ NE Traitor's Passage!)",
+          "role": "Pagrindinis clear (Traitor's Passage crashas dauguma pataisytas 1.0.0b/1.0.0c)",
           "supports": [
             {
               "name": "Overabundance I",
@@ -300,7 +300,7 @@
       "checklist": [
         {
           "zone": "Traitor's Passage",
-          "task": "Balbala, the Traitor (atrakina Sekhemas) | ⚠️ BE ORB OF STORMS"
+          "task": "Balbala, the Traitor (atrakina Sekhemas) | (senas OoS crashas dauguma pataisytas 1.0.0b/1.0.0c)"
         },
         {
           "zone": "Trial of the Sekhemas",
@@ -344,7 +344,7 @@
             "zone": "Traitor's Passage",
             "type": "branch",
             "reward": "1-as Ascendancy",
-            "tell": "Nužudyk Balbala → atrakina Trial of the Sekhemas. ⚠️ NENAUDOK Orb of Storms!"
+            "tell": "Nužudyk Balbala → atrakina Trial of the Sekhemas. (Senas OoS crashas dauguma pataisytas 1.0.0b/1.0.0c)."
           },
           {
             "zone": "Halani Gates",
@@ -853,7 +853,7 @@
         },
         {
           "zone": "Square of the Saviour",
-          "task": "Lumerius (Act 5 Bosas)"
+          "task": "Lumerius (Act 5 Bosas — palengvintas 1.0.0c patche)"
         }
       ],
       "route": {
@@ -901,7 +901,7 @@
           {
             "zone": "Square of the Saviour",
             "type": "boss",
-            "tell": "Act 5 bosas: Lumerius."
+            "tell": "Act 5 bosas: Lumerius (po 1.0.0c palengvintas)."
           }
         ]
       }
@@ -936,18 +936,26 @@
         {
           "name": "Cast on Elemental Ailment",
           "type": "spirit",
-          "role": "Triggerina Comet (Shock + Freeze + Ignite)",
+          "role": "KRITINĖ TVARKA: Snap PRIEŠ Comet! (Elemental Focus neleidžia Comet vogti Freeze)",
           "supports": [
             {
-              "name": "Comet",
+              "name": "1. Snap (PRIEŠ Comet!)",
               "color": "int"
             },
             {
-              "name": "Efficiency",
+              "name": "2. Comet",
               "color": "int"
             },
             {
-              "name": "Spell Cascade / Concentrated",
+              "name": "Elemental Focus",
+              "color": "int"
+            },
+            {
+              "name": "Spell Cascade",
+              "color": "int"
+            },
+            {
+              "name": "Uhtred's Augury",
               "color": "int"
             }
           ]
@@ -1033,7 +1041,7 @@
         },
         {
           "zone": "Nexus of Nightmare",
-          "task": "The Beast (Finalinis kampanijos bosas)"
+          "task": "⚠️ The Beast (Finalinis bosas — SUSTIPRINTAS 1.0.0c! Pasiruošk gynybą ir DMG)"
         },
         {
           "zone": "The Ziggurat Refuge",
@@ -1063,7 +1071,7 @@
           {
             "zone": "Nexus of Nightmare",
             "type": "boss",
-            "tell": "The Beast (Finalinis kampanijos bosas)."
+            "tell": "⚠️ The Beast (Finalinis kampanijos bosas — SUSTIPRINTAS 1.0.0c! Prieš kovą patikrink ES, resistus ir Single Target DMG)."
           },
           {
             "zone": "The Ziggurat Refuge",
@@ -1181,5 +1189,64 @@
       "level": 60,
       "message": "Atnaujink Flasks (60 lyg.) ir ruošk aukšto ES šalmą/krūtinę prieš CI."
     }
-  ]
+  ],
+  "storageKey": "poe2_companion_v1::Anime Princess - Spark Comet Stormweaver (1.0)",
+  "endgameTransition": {
+    "patch": "1.0.0c",
+    "stormweaverNote": "1.0.0c pataisa: Infusion Remnantai nebelieka amžinai ir neberesetina buffo taimerio pasiekus max Infusions.",
+    "coeaRule": {
+      "title": "KRITINĖ TAISYKLĖ — Cast on Elemental Ailment gemų tvarka",
+      "order": "Snap PRIVALO būti įdėtas PRIEŠ Comet",
+      "supports": [
+        {
+          "name": "Elemental Focus",
+          "color": "int"
+        },
+        {
+          "name": "Spell Cascade",
+          "color": "int"
+        },
+        {
+          "name": "Uhtred's Augury",
+          "color": "int"
+        }
+      ],
+      "explanation": "Elemental Focus neleidžia Comet vogti Freeze, todėl visą Freeze generuoja Spark."
+    },
+    "manaLoop": {
+      "title": "Atmospheric Mana + Mana Remnants loopas (begalinė mana)",
+      "steps": [
+        "Nuleidi maną žemiau 35 % (Low Mana)",
+        "Gauni 4 sek. langą, kai gali castint ir triggerint net su 0 manos",
+        "Pasirenki Mana Remnantą virš slenksčio → loopas sukasi iš naujo"
+      ]
+    },
+    "weaponSets": {
+      "set1": "Visi aktyvūs skillai, IŠSKYRUS Frost Bomb ir Elemental Weakness.",
+      "set2": "Frost Bomb ir Elemental Weakness.",
+      "spirit": "Įjungti ABIEJUOSE Weapon Setuose (Set 1 + Set 2)."
+    },
+    "lateGamePriorities": [
+      {
+        "label": "Single Target (kietiems bosams)",
+        "detail": "Firestorm"
+      },
+      {
+        "label": "Uptime prioritetas",
+        "detail": "Nuolatinis Elemental Archon — ieškok „Increased Effect of Archon Buffs“ ant diržo ir pasyviniame medyje."
+      },
+      {
+        "label": "Gynybos prioritetai",
+        "detail": "„Greater Aegis Affinity“ ant jewelų ir „Heart of Ice“ ant body armour."
+      }
+    ],
+    "checklist": [
+      "Mana Flask su Instant Recovery (avarinis saugiklis Low Mana loopui) — PRIVALOMA",
+      "Cast on Elemental Ailment: Snap įdėtas PRIEŠ Comet + Elemental Focus, Spell Cascade, Uhtred's Augury",
+      "Weapon Set 2 paskirtas tik Frost Bomb + Elemental Weakness, o Spirit gemai įjungti Set 1 + Set 2",
+      "Kietiems bosams (Single Target) paruoštas Firestorm",
+      "Elemental Archon uptime: „Increased Effect of Archon Buffs“ ant diržo ir pasyvų medyje",
+      "Gynyba: „Greater Aegis Affinity“ ant jewelų ir „Heart of Ice“ ant body armour"
+    ]
+  }
 }
